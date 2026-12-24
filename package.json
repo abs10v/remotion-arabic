@@ -1,0 +1,64 @@
+{
+  "name": "remotion-arabic",
+  "version": "0.1.0",
+  "description": "Animate Arabic text in Remotion without breaking letter joining or the order of mixed Arabic/English text",
+  "license": "MIT",
+  "author": "abs10v",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.ar.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abs10v/remotion-arabic.git"
+  },
+  "bugs": "https://github.com/abs10v/remotion-arabic/issues",
+  "homepage": "https://github.com/abs10v/remotion-arabic#readme",
+  "keywords": [
+    "remotion",
+    "arabic",
+    "rtl",
+    "bidi",
+    "typewriter",
+    "kashida",
+    "tatweel",
+    "text-animation",
+    "react",
+    "video"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "studio": "npm run build && remotion studio example/src/index.ts",
+    "render": "npm run build && remotion render example/src/index.ts Demo out/demo.mp4",
+    "prepublishOnly": "npm run build && npm run typecheck && npm test"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "remotion": ">=4.0.0"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "@remotion/cli": "^4.0.551",
+    "@types/react": "^19.3.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
