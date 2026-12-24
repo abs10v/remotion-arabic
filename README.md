@@ -18,7 +18,7 @@ Common text animations assume Latin letters. With Arabic:
 ## Install
 
 ```bash
-npm install https://github.com/abs10v/remotion-arabic/releases/download/v0.1.0/remotion-arabic-0.1.0.tgz
+npm install github:abs10v/remotion-arabic
 ```
 
 Needs `remotion` 4+ and `react` 18+. Load an Arabic font yourself, for example with `@remotion/google-fonts`.

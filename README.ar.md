@@ -18,7 +18,7 @@
 </div>
 
 ```bash
-npm install https://github.com/abs10v/remotion-arabic/releases/download/v0.1.0/remotion-arabic-0.1.0.tgz
+npm install github:abs10v/remotion-arabic
 ```
 
 ```tsx
